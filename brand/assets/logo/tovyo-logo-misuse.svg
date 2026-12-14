@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" role="img" aria-labelledby="tvMisuseTitle">
+  <title id="tvMisuseTitle">Incorrect uses of the TOVYO logo</title>
+  <rect width="900" height="620" fill="#FAF7F0"/>
+  <text x="40" y="44" font-family="Inter, sans-serif" font-size="18" font-weight="600" fill="#0B1F1C">Do not do these</text>
+
+  <!-- 1 stretched -->
+  <g transform="translate(40,90)">
+    <rect width="260" height="140" fill="#F2EEE3"/>
+    <g transform="translate(70,26) scale(0.86,0.56)">
+      <g fill="none" stroke="#0B1F1C" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 18 L50 44"/><path d="M80 18 L50 44"/><path d="M50 44 L50 56"/>
+        <circle cx="50" cy="74" r="9" fill="#B24A28"/>
+      </g>
+    </g>
+    <line x1="20" y1="120" x2="240" y2="20" stroke="#A3342B" stroke-width="4"/>
+  </g>
+  <text x="40" y="256" font-family="Inter, sans-serif" font-size="13" fill="#4A5652">Do not stretch or squash</text>
+
+  <!-- 2 rotated -->
+  <g transform="translate(330,90)">
+    <rect width="260" height="140" fill="#F2EEE3"/>
+    <g transform="translate(110,20) rotate(-16) scale(0.92)">
+      <g fill="none" stroke="#0B1F1C" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 18 L50 44"/><path d="M80 18 L50 44"/><path d="M50 44 L50 56"/>
+        <circle cx="50" cy="74" r="9" fill="#B24A28"/>
+      </g>
+    </g>
+    <line x1="20" y1="120" x2="240" y2="20" stroke="#A3342B" stroke-width="4"/>
+  </g>
+  <text x="330" y="256" font-family="Inter, sans-serif" font-size="13" fill="#4A5652">Do not rotate the mark</text>
+
+  <!-- 3 recoloured -->
+  <g transform="translate(620,90)">
+    <rect width="260" height="140" fill="#F2EEE3"/>
+    <g transform="translate(110,20) scale(0.92)">
+      <g fill="none" stroke="#7A4A63" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 18 L50 44"/><path d="M80 18 L50 44"/><path d="M50 44 L50 56"/>
+        <circle cx="50" cy="74" r="9" fill="#A67C24"/>
+      </g>
+    </g>
+    <line x1="20" y1="120" x2="240" y2="20" stroke="#A3342B" stroke-width="4"/>
+  </g>
+  <text x="620" y="256" font-family="Inter, sans-serif" font-size="13" fill="#4A5652">Do not recolour the mark</text>
+
+  <!-- 4 effects -->
+  <g transform="translate(40,290)">
+    <rect width="260" height="140" fill="#F2EEE3"/>
+    <g transform="translate(110,20) scale(0.92)" style="filter: drop-shadow(7px 9px 3px rgba(11,31,28,0.6))">
+      <g fill="none" stroke="#0B1F1C" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 18 L50 44"/><path d="M80 18 L50 44"/><path d="M50 44 L50 56"/>
+        <circle cx="50" cy="74" r="9" fill="#B24A28"/>
+      </g>
+    </g>
+    <line x1="20" y1="120" x2="240" y2="20" stroke="#A3342B" stroke-width="4"/>
+  </g>
+  <text x="40" y="456" font-family="Inter, sans-serif" font-size="13" fill="#4A5652">Do not add shadows or effects</text>
+
+  <!-- 5 busy background -->
+  <g transform="translate(330,290)">
+    <rect width="260" height="140" fill="#2E6F5C"/>
+    <circle cx="58" cy="38" r="32" fill="#A67C24"/>
+    <circle cx="212" cy="112" r="44" fill="#7A4A63"/>
+    <g transform="translate(110,20) scale(0.92)">
+      <g fill="none" stroke="#0B1F1C" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 18 L50 44"/><path d="M80 18 L50 44"/><path d="M50 44 L50 56"/>
+        <circle cx="50" cy="74" r="9" fill="#B24A28"/>
+      </g>
+    </g>
+    <line x1="20" y1="120" x2="240" y2="20" stroke="#A3342B" stroke-width="4"/>
+  </g>
+  <text x="330" y="456" font-family="Inter, sans-serif" font-size="13" fill="#4A5652">Do not place on busy backgrounds</text>
+
+  <!-- 6 rearranged -->
+  <g transform="translate(620,290)">
+    <rect width="260" height="140" fill="#F2EEE3"/>
+    <g transform="translate(52,28) scale(0.72)">
+      <g fill="none" stroke="#0B1F1C" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 18 L50 44"/><path d="M80 18 L50 44"/><path d="M50 44 L50 56"/>
+        <circle cx="50" cy="74" r="9" fill="#B24A28"/>
+      </g>
+    </g>
+    <g transform="translate(130,52)" fill="none" stroke="#0B1F1C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M2 2 L14 2"/><path d="M8 2 V30"/><circle cx="26" cy="16" r="13"/><path d="M46 2 L58 28"/><path d="M70 2 L58 28"/>
+    </g>
+    <line x1="20" y1="120" x2="240" y2="20" stroke="#A3342B" stroke-width="4"/>
+  </g>
+  <text x="620" y="456" font-family="Inter, sans-serif" font-size="13" fill="#4A5652">Do not redraw or rearrange parts</text>
+
+  <text x="40" y="520" font-family="Inter, sans-serif" font-size="13" fill="#5F6B66">Also not allowed: outlining the wordmark, changing the node colour to match a partner,</text>
+  <text x="40" y="542" font-family="Inter, sans-serif" font-size="13" fill="#5F6B66">placing the logo inside another shape, or using the symbol as a bullet character.</text>
+  <text x="40" y="578" font-family="Inter, sans-serif" font-size="13" fill="#5F6B66">When in doubt, use a supplied SVG exactly as delivered.</text>
+</svg>

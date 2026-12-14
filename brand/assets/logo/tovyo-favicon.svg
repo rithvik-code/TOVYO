@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-labelledby="tvTitle">
+  <title id="tvTitle">TOVYO favicon</title>
+  <g fill="none" stroke="#0B1F1C" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7.4 6.2 L15.4 13.4"/>
+    <path d="M24.6 6.2 L16.6 13.4"/>
+    <path d="M16 13.4 L16 17"/>
+  </g>
+  <circle cx="16" cy="22.8" r="3" fill="#B24A28"/>
+</svg>

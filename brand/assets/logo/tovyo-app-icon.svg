@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-labelledby="tvTitle">
+  <title id="tvTitle">TOVYO app icon</title>
+  <rect width="1024" height="1024" rx="230" fill="#0B1F1C"/>
+  <g transform="translate(198.00,198.00) scale(6.2800)" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 18 L50 44" stroke="#F4F1E8"/>
+    <path d="M80 18 L50 44" stroke="#F4F1E8"/>
+    <path d="M50 44 L50 56" stroke="#F4F1E8"/>
+    <circle cx="50" cy="74" r="9" fill="#E08A63" stroke="none"/>
+  </g>
+</svg>

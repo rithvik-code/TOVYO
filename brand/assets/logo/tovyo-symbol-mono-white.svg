@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-labelledby="tvTitle">
+  <title id="tvTitle">TOVYO symbol, monochrome white</title>
+  <g transform="translate(0.00,0.00) scale(1.0000)" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 18 L50 44" stroke="#FFFFFF"/>
+    <path d="M80 18 L50 44" stroke="#FFFFFF"/>
+    <path d="M50 44 L50 56" stroke="#FFFFFF"/>
+    <circle cx="50" cy="74" r="9" fill="#FFFFFF" stroke="none"/>
+  </g>
+</svg>

@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOVYO — Brand presentation</title>
+<style>
+  @font-face{font-family:"Instrument Sans";src:local("Instrument Sans"),local("Inter"),local("Segoe UI");}
+  :root{
+    --ink:#0B1F1C; --clay:#B24A28; --pine:#14453B; --paper:#FAF7F0; --surface:#FFF;
+    --border:#E3DCCB; --muted:#4A5652; --subtle:#5F6B66;
+    --dBg:#071311; --dSurf:#0E1D19; --dBorder:#24352E; --dText:#F4F1E8; --dText2:#B4BCB4; --dClay:#E08A63;
+  }
+  *{box-sizing:border-box}
+  html{scroll-snap-type:y mandatory}
+  body{margin:0;background:var(--paper);color:var(--ink);
+       font-family:"Instrument Sans","Inter",system-ui,-apple-system,sans-serif;}
+  section{min-height:100vh;scroll-snap-align:start;padding:72px 8vw;display:flex;flex-direction:column;justify-content:center;position:relative;border-bottom:1px solid var(--border)}
+  section.dark{background:var(--dBg);color:var(--dText);border-bottom-color:var(--dBorder)}
+  h1{font-size:clamp(40px,6vw,84px);line-height:1.02;letter-spacing:-.03em;font-weight:600;margin:0 0 20px}
+  h2{font-size:clamp(28px,3.4vw,46px);line-height:1.1;letter-spacing:-.02em;font-weight:600;margin:0 0 18px}
+  h3{font-size:15px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;margin:0 0 18px;color:var(--subtle)}
+  .dark h3{color:var(--dClay)}
+  p{font-size:clamp(16px,1.3vw,20px);line-height:1.55;margin:0 0 16px;max-width:62ch;color:var(--muted)}
+  .dark p{color:var(--dText2)}
+  .lead{font-size:clamp(18px,1.7vw,26px);color:var(--ink);max-width:56ch}
+  .dark .lead{color:var(--dText)}
+  .num{position:absolute;bottom:28px;right:8vw;font-size:12px;letter-spacing:.14em;color:var(--subtle)}
+  .dark .num{color:var(--dText2)}
+  .grid{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:8px}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:22px 20px}
+  .dark .card{background:var(--dSurf);border-color:var(--dBorder)}
+  .card h4{margin:0 0 8px;font-size:17px;font-weight:600;letter-spacing:-.01em}
+  .card p{font-size:14px;margin:0;color:var(--muted);line-height:1.5}
+  .dark .card p{color:var(--dText2)}
+  .sw{height:88px;border-radius:10px;border:1px solid rgba(0,0,0,.06);margin-bottom:10px}
+  .code{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:var(--subtle)}
+  .row{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-end;margin-top:12px}
+  img{max-width:100%;display:block}
+  .tagline{font-size:clamp(16px,1.5vw,22px);color:var(--subtle);letter-spacing:.02em}
+  .dark .tagline{color:var(--dText2)}
+  table{border-collapse:collapse;margin-top:8px;font-size:15px;width:100%;max-width:760px}
+  th,td{text-align:left;padding:10px 14px 10px 0;border-bottom:1px solid var(--border);vertical-align:top}
+  .dark th,.dark td{border-color:var(--dBorder)}
+  th{font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--subtle)}
+  .dark th{color:var(--dClay)}
+  .quiet{font-size:13px;color:var(--subtle);margin-top:26px;max-width:70ch}
+  .dark .quiet{color:var(--dText2)}
+  .swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:8px}
+  .type-demo{border-top:1px solid var(--border);padding-top:18px;margin-top:18px}
+  .dark .type-demo{border-color:var(--dBorder)}
+</style>
+</head>
+<body>
+
+<!-- 1 cover -->
+<section class="dark">
+  <div style="margin-bottom:44px">
+    <img src="assets/logo/tovyo-logo-primary-dark.svg" alt="TOVYO" width="520" height="85">
+  </div>
+  <h1>One intelligence.<br>Every subject.<br><span style="color:var(--dClay)">Every learner.</span></h1>
+  <p class="tagline">Brand identity · Phase 03 · December 2026</p>
+  <span class="num">01</span>
+</section>
+
+<!-- 2 the problem -->
+<section>
+  <h3>The problem with our category</h3>
+  <h2>Education brands choose a side.<br>We cannot.</h2>
+  <p class="lead">One product serves a ten-year-old, a university student, a professional and a researcher. Playful branding excludes the adults. Serious branding excludes the child. So we built neither.</p>
+  <div class="grid">
+    <div class="card"><h4>No mascots</h4><p>Nothing in the product needs a character to explain it.</p></div>
+    <div class="card"><h4>No blue</h4><p>Every education product is blue. Blue would make us invisible.</p></div>
+    <div class="card"><h4>No clichés</h4><p>No cap, book, bulb, brain or rocket. Five shapes, zero information.</p></div>
+  </div>
+  <span class="num">02</span>
+</section>
+
+<!-- 3 strategy -->
+<section>
+  <h3>Strategy</h3>
+  <h2>We are the excellent tutor<br>who never flatters you.</h2>
+  <table>
+    <tr><th>Purpose</th><td>Make deep understanding available to anyone, at any age, in any subject.</td></tr>
+    <tr><th>Promise</th><td>You will know what you know, and you will know what to learn next.</td></tr>
+    <tr><th>Archetype</th><td>The Sage, with a Maker's hands. Beside you, not above you.</td></tr>
+    <tr><th>Values</th><td>Clarity over cleverness · Evidence over encouragement · Respect · Access by default · Restraint</td></tr>
+    <tr><th>Differentiator</th><td>A visible model of your knowledge, proven skill by skill.</td></tr>
+  </table>
+  <span class="num">03</span>
+</section>
+
+<!-- 4 the mark -->
+<section class="dark">
+  <h3>The mark</h3>
+  <div style="display:flex;gap:56px;align-items:center;flex-wrap:wrap">
+    <div>
+      <img src="assets/logo/tovyo-symbol.svg" alt="TOVYO symbol" width="220" height="220">
+    </div>
+    <div style="flex:1;min-width:280px">
+      <h2>Two paths meet.<br>A third continues.<br>A node resolves.</h2>
+      <p>The silhouette is the <strong>Y</strong> of TOVYO. The clay node reads as the <strong>O</strong>. Many subjects, ages and starting points arrive at one point of understanding.</p>
+      <p>36° arms, one stem, one circle. Stroke 11 on a 100 grid, round caps. No fill except the node — so it stays sharp at 16 px.</p>
+    </div>
+  </div>
+  <span class="num">04</span>
+</section>
+
+<!-- 5 directions considered -->
+<section>
+  <h3>Directions considered</h3>
+  <h2>Four were drawn. One survived.</h2>
+  <table>
+    <tr><th>Convergence</th><td><strong>Chosen.</strong> Owns a letter, states the strategy, works at 16 px.</td></tr>
+    <tr><th>The lattice</th><td>A good pattern, a bad mark. Says "network", which everyone says.</td></tr>
+    <tr><th>The aperture</th><td>Reads as a camera. Needs gradient to work. No link to the name.</td></tr>
+    <tr><th>The letterform cut</th><td>Merging V and Y hurt legibility and left no icon.</td></tr>
+  </table>
+  <span class="num">05</span>
+</section>
+
+<!-- 6 logo family -->
+<section>
+  <h3>Logo system</h3>
+  <h2>One drawing, thirteen files.</h2>
+  <div class="row" style="margin-bottom:24px">
+    <img src="assets/logo/tovyo-logo-primary-light.svg" alt="primary logo" width="480">
+  </div>
+  <div class="row" style="gap:36px;align-items:flex-end">
+    <div><img src="assets/logo/tovyo-symbol.svg" width="72" alt=""><div class="code">symbol</div></div>
+    <div><img src="assets/logo/tovyo-monogram.svg" width="72" alt=""><div class="code">monogram</div></div>
+    <div><img src="assets/logo/tovyo-app-icon.svg" width="72" alt=""><div class="code">app icon</div></div>
+    <div><img src="assets/logo/tovyo-favicon.svg" width="32" alt=""><div class="code">favicon</div></div>
+    <div><img src="assets/logo/tovyo-logo-stacked.svg" width="120" alt=""><div class="code">stacked</div></div>
+  </div>
+  <p class="quiet">Clear space = cap height ÷ 4. Minimum lockup 120 px. Minimum symbol 24 px. Never stretch, rotate, recolour or retype it.</p>
+  <span class="num">06</span>
+</section>
+
+<!-- 7 colour -->
+<section class="dark">
+  <h3>Colour</h3>
+  <h2>Paper, ink and clay.<br>Not blue. Not neon.</h2>
+  <div class="swatches">
+    <div><div class="sw" style="background:#0B1F1C"></div><div class="code">ink #0B1F1C · text, grounds</div></div>
+    <div><div class="sw" style="background:#B24A28"></div><div class="code">clay #B24A28 · one accent</div></div>
+    <div><div class="sw" style="background:#14453B"></div><div class="code">pine #14453B · links</div></div>
+    <div><div class="sw" style="background:#FAF7F0"></div><div class="code">paper #FAF7F0 · ground</div></div>
+    <div><div class="sw" style="background:#5F6B66"></div><div class="code">text-3 #5F6B66 · 5.19:1</div></div>
+    <div><div class="sw" style="background:#E08A63"></div><div class="code">dark clay #E08A63 · 6.61:1</div></div>
+  </div>
+  <p class="quiet">Contrast measured, not assumed: ink on paper 16.00:1, clay on paper 5.03:1, white on clay 5.38:1, pine on paper 10.10:1. Product code uses semantic tokens, never raw hex.</p>
+  <span class="num">07</span>
+</section>
+
+<!-- 8 typography -->
+<section>
+  <h3>Typography</h3>
+  <div style="font-size:clamp(32px,4.4vw,60px);letter-spacing:-.03em;line-height:1.02;font-weight:600">Prove what you can do.</div>
+  <div style="font-family:Georgia,serif;font-size:clamp(17px,1.5vw,21px);line-height:1.72;max-width:64ch;margin-top:22px;color:var(--muted)">
+    Long explanations are set in a serif at 18 px with a 1.72 line height and a 60–72 character measure. Interface text is Inter at 16 px. Headings are Instrument Sans. Numbers are tabular and always carry their unit.
+  </div>
+  <table style="margin-top:26px">
+    <tr><th>Display</th><td>Instrument Sans 600 · -0.02em</td></tr>
+    <tr><th>Reading</th><td>Source Serif 4 400 · 18 / 1.72</td></tr>
+    <tr><th>Code</th><td>Geist Mono 400 · 14 / 1.6</td></tr>
+    <tr><th>Maths</th><td>KaTeX / STIX Two Math · 1.05× body</td></tr>
+  </table>
+  <span class="num">08</span>
+</section>
+
+<!-- 9 visual language -->
+<section class="dark">
+  <h3>Visual language</h3>
+  <h2>A line and a node.<br>That is the whole system.</h2>
+  <div style="border-radius:12px;overflow:hidden;border:1px solid var(--dBorder);height:180px;background:#FAF7F0;background-image:url('assets/patterns/pattern-convergence.svg');background-size:180px 180px;margin:12px 0 24px"></div>
+  <div class="grid">
+    <div class="card"><h4>Patterns</h4><p>One seamless tile of links and clay nodes. Background only, never behind text.</p></div>
+    <div class="card"><h4>Depth</h4><p>Three levels: flat, raised, overlay. No glass, no glow, no inner shadow.</p></div>
+    <div class="card"><h4>Illustration</h4><p>Line diagrams of the thing itself. No faces, no mascots, no metaphor animals.</p></div>
+  </div>
+  <span class="num">09</span>
+</section>
+
+<!-- 10 motion -->
+<section>
+  <h3>Motion</h3>
+  <h2>Motion shows cause.<br>It never celebrates itself.</h2>
+  <table>
+    <tr><th>80 ms</th><td>Colour and opacity</td></tr>
+    <tr><th>140 ms</th><td>Small transforms, icons, feedback on an answer</td></tr>
+    <tr><th>200 ms</th><td>Buttons, tabs, cards</td></tr>
+    <tr><th>320 ms</th><td>Panels, modals, page change</td></tr>
+    <tr><th>480 ms</th><td>Once only: logo draw-in, a progress value landing</td></tr>
+  </table>
+  <p class="quiet">Nothing loops except a loading indicator. Nothing moves while a learner reads. Reduced motion sets every duration to 1 ms and keeps every state change.</p>
+  <span class="num">10</span>
+</section>
+
+<!-- 11 voice -->
+<section>
+  <h3>Voice</h3>
+  <h2>Exact about the work.<br>Generous about the person.</h2>
+  <table>
+    <tr><th>Instead of</th><td>"You're a superstar! 🎉"</td></tr>
+    <tr><th>Write</th><td>"You proved 4 of 4 skills. Next: applying it to word problems."</td></tr>
+    <tr><th>Instead of</th><td>"Oops! Something went wrong 😅"</td></tr>
+    <tr><th>Write</th><td>"We could not save that. Your text is still here. Try again."</td></tr>
+  </table>
+  <p class="quiet">One idea per sentence. Numbers with units. No flattery, no scolding, no emoji. The voice does not change with age — only the density does.</p>
+  <span class="num">11</span>
+</section>
+
+<!-- 12 one brand -->
+<section class="dark">
+  <h3>Architecture</h3>
+  <h2>One brand. No sub-brands.</h2>
+  <p>TOVYO Brain, Learn, Explore, Labs, Exam, Voice and Progress are rejected as brand names. They split attention across seven names nobody knows yet, and "Brain" is the cliché we banned.</p>
+  <p>Features keep plain nouns: <strong>Path, Lesson, Check, Record, Sources, Tutor, Practice</strong>. They get no logo, no colour and no icon of their own.</p>
+  <p class="quiet">If a second brand is ever needed: the parent wordmark stays whole, one extra accent maximum, same grid, same icons, same voice. Two sub-brands, ever.</p>
+  <span class="num">12</span>
+</section>
+
+<!-- 13 applications -->
+<section>
+  <h3>Applications</h3>
+  <h2>The identity at work.</h2>
+  <div class="row" style="align-items:flex-start;gap:24px">
+    <img src="assets/templates/social-square.svg" alt="social template" width="300" style="border-radius:12px;border:1px solid var(--border)">
+    <div style="flex:1;min-width:260px">
+      <img src="assets/templates/email-header.svg" alt="email header" width="460" style="border-radius:8px;margin-bottom:24px">
+      <p class="quiet">Header 64 px with the lockup at 120 px. Dashboard on 12 columns. Reading column 720 px on paper, content on white. Tutor is a panel, not a personality. App icon clears the iOS mask.</p>
+    </div>
+  </div>
+  <span class="num">13</span>
+</section>
+
+<!-- 14 accessibility -->
+<section>
+  <h3>Accessibility and global readiness</h3>
+  <h2>A 10-year-old and a 70-year-old<br>read the same screen.</h2>
+  <div class="grid">
+    <div class="card"><h4>Contrast</h4><p>Every pair measured. Body 4.5:1, controls 3:1. Status carries a shape and a word, never colour alone.</p></div>
+    <div class="card"><h4>Scripts</h4><p>Logical properties for RTL. Noto fallbacks for Arabic, Hebrew, Devanagari, Bengali, Thai and CJK. The logo is never mirrored.</p></div>
+    <div class="card"><h4>Limits</h4><p>Works at 320 px, 200 % zoom, 1× density. Body 16 px minimum. Touch targets 44 px.</p></div>
+  </div>
+  <span class="num">14</span>
+</section>
+
+<!-- 15 close -->
+<section class="dark">
+  <div style="margin-bottom:40px">
+    <img src="assets/logo/tovyo-logo-primary-dark.svg" alt="TOVYO" width="400" height="66">
+  </div>
+  <h1>A company people trust<br>with their learning journey.</h1>
+  <p class="tagline">brand/brand-guidelines.md · brand/reference-sheet.md · brand/assets/</p>
+  <span class="num">15</span>
+</section>
+
+</body>
+</html>

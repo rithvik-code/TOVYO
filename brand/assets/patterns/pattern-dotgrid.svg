@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-labelledby="tvDotTitle">
+  <title id="tvDotTitle">TOVYO dot grid texture</title>
+  <!-- Seamless 32 px tile. Use at 3-5% opacity on large empty areas. -->
+  <rect width="32" height="32" fill="none"/>
+  <circle cx="8" cy="8" r="1.1" fill="#0B1F1C" opacity="0.28"/>
+  <circle cx="24" cy="24" r="1.1" fill="#0B1F1C" opacity="0.28"/>
+</svg>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" class="theme-light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOVYO — interface prototype</title>
+<meta name="description" content="High-fidelity interface prototype for TOVYO, phase 04.">
+<link rel="icon" href="../../brand/assets/logo/tovyo-favicon.svg">
+<link rel="stylesheet" href="../../brand/assets/tokens/tokens.css">
+<link rel="stylesheet" href="app.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Geist+Mono:wght@400;500&display=swap">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="app" aria-live="off"></div>
+
+<dialog class="cmdk" id="cmdk" aria-label="Search and commands">
+  <input class="cmdk__input" id="cmdkInput" type="search" placeholder="Search pages, actions, topics…" autocomplete="off" aria-label="Search pages and actions">
+  <ul class="cmdk__list" id="cmdkList" role="listbox" aria-label="Results"></ul>
+</dialog>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="screens.js"></script>
+</body>
+</html>

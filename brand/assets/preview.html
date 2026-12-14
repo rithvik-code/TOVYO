@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOVYO brand asset check</title>
+<style>
+  :root{
+    --ink:#0B1F1C; --clay:#B24A28; --pine:#14453B; --paper:#FAF7F0; --surface:#fff;
+    --sunken:#F2EEE3; --border:#E3DCCB; --muted:#4A5652; --subtle:#5F6B66;
+    --dBg:#071311; --dSurf:#0E1D19; --dBorder:#24352E; --dText:#F4F1E8; --dText2:#B4BCB4; --dClay:#E08A63;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+       font-family:Inter,system-ui,-apple-system,sans-serif;font-size:15px;line-height:1.5}
+  h1{font-size:28px;letter-spacing:-.02em;margin:0 0 4px}
+  h2{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--subtle);margin:40px 0 12px;font-weight:600}
+  .wrap{max-width:1100px;margin:0 auto;padding:40px 24px 80px}
+  .row{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:24px}
+  .dark{background:var(--dBg);color:var(--dText);border-color:var(--dBorder)}
+  .dark .card{background:var(--dSurf);border-color:var(--dBorder);color:var(--dText)}
+  .label{font-size:12px;color:var(--subtle);margin-top:10px}
+  .dark .label{color:var(--dText2)}
+  img{display:block;max-width:100%;height:auto}
+  .swatch{border-radius:10px;height:64px;flex:1 1 120px;border:1px solid rgba(11,31,28,.08)}
+  .sw{border-radius:10px;height:56px;flex:1 1 90px}
+  .tag{font-size:11px;color:var(--subtle);margin-top:6px}
+  .dark .tag{color:var(--dText2)}
+  .size-note{font-size:11px;color:var(--subtle)}
+  .pattern{width:100%;height:120px;border-radius:12px;overflow:hidden;border:1px solid var(--border);
+           background-image:url('patterns/pattern-convergence.svg');background-size:240px 240px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>TOVYO brand asset check</h1>
+  <p style="color:var(--muted);margin:0">Internal page. Renders every supplied asset exactly as shipped. Not a product screen.</p>
+
+  <h2>Primary lockup</h2>
+  <div class="card">
+    <img src="logo/tovyo-logo-primary-light.svg" alt="TOVYO primary logo on light" width="608" height="100">
+    <div class="label">tovyo-logo-primary-light.svg · 608 × 100</div>
+  </div>
+
+  <h2>Dark lockup</h2>
+  <div class="dark card">
+    <img src="logo/tovyo-logo-primary-dark.svg" alt="TOVYO primary logo on dark" width="608" height="100">
+    <div class="label">tovyo-logo-primary-dark.svg</div>
+  </div>
+
+  <h2>Wordmark and symbol</h2>
+  <div class="row">
+    <div class="card"><img src="logo/tovyo-wordmark-ink.svg" alt="TOVYO wordmark" width="380">
+      <div class="label">wordmark · ink</div></div>
+    <div class="card"><img src="logo/tovyo-symbol.svg" alt="TOVYO symbol" width="88" height="88">
+      <div class="label">symbol · clay node</div></div>
+    <div class="card"><img src="logo/tovyo-monogram.svg" alt="TOVYO monogram" width="88" height="88">
+      <div class="label">monogram</div></div>
+  </div>
+
+  <h2>Small sizes</h2>
+  <div class="card">
+    <div class="row" style="align-items:flex-end;gap:28px">
+      <div><img src="logo/tovyo-symbol.svg" width="64" height="64" alt=""><div class="size-note">64</div></div>
+      <div><img src="logo/tovyo-symbol.svg" width="32" height="32" alt=""><div class="size-note">32</div></div>
+      <div><img src="logo/tovyo-symbol.svg" width="24" height="24" alt=""><div class="size-note">24</div></div>
+      <div><img src="logo/tovyo-favicon.svg" width="16" height="16" alt=""><div class="size-note">16 opt.</div></div>
+      <div style="margin-left:24px"><img src="logo/tovyo-app-icon.svg" width="96" height="96" alt=""><div class="size-note">app icon</div></div>
+      <div><img src="logo/tovyo-favicon.svg" width="32" height="32" alt=""><div class="size-note">favicon 32</div></div>
+    </div>
+  </div>
+
+  <h2>Palette</h2>
+  <div class="row">
+    <div style="flex:1 1 120px"><div class="sw" style="background:#0B1F1C"></div><div class="tag">Ink #0B1F1C</div></div>
+    <div style="flex:1 1 120px"><div class="sw" style="background:#B24A28"></div><div class="tag">Clay #B24A28</div></div>
+    <div style="flex:1 1 120px"><div class="sw" style="background:#14453B"></div><div class="tag">Pine #14453B</div></div>
+    <div style="flex:1 1 120px"><div class="sw" style="background:#FAF7F0;border:1px solid #E3DCCB"></div><div class="tag">Paper #FAF7F0</div></div>
+    <div style="flex:1 1 120px"><div class="sw" style="background:#5F6B66"></div><div class="tag">Tertiary #5F6B66</div></div>
+    <div style="flex:1 1 120px"><div class="sw" style="background:#C9BFA9"></div><div class="tag">Border strong</div></div>
+  </div>
+
+  <h2>Data series</h2>
+  <div class="row">
+    <div style="flex:1 1 80px"><div class="sw" style="background:#C05B33"></div></div>
+    <div style="flex:1 1 80px"><div class="sw" style="background:#2E6F5C"></div></div>
+    <div style="flex:1 1 80px"><div class="sw" style="background:#46627F"></div></div>
+    <div style="flex:1 1 80px"><div class="sw" style="background:#A67C24"></div></div>
+    <div style="flex:1 1 80px"><div class="sw" style="background:#2E7F86"></div></div>
+    <div style="flex:1 1 80px"><div class="sw" style="background:#7A4A63"></div></div>
+    <div style="flex:1 1 80px"><div class="sw" style="background:#5F7A3A"></div></div>
+    <div style="flex:1 1 80px"><div class="sw" style="background:#4C5551"></div></div>
+  </div>
+
+  <h2>Pattern and icons</h2>
+  <div class="pattern"></div>
+  <div class="card" style="margin-top:16px"><img src="icons/tovyo-icons.svg" width="480" height="168" alt="icon set"></div>
+
+  <h2>Templates</h2>
+  <div class="row">
+    <div class="card" style="flex:1 1 320px"><img src="templates/social-square.svg" width="320" alt="social template"></div>
+    <div class="card" style="flex:1 1 420px"><img src="templates/slide-cover.svg" width="420" alt="slide cover">
+      <div class="label">slide cover 16:9</div></div>
+  </div>
+  <div class="card" style="margin-top:16px"><img src="templates/email-header.svg" width="600" alt="email header"></div>
+
+  <h2>Usage rules</h2>
+  <div class="card"><img src="logo/tovyo-logo-misuse.svg" width="900" alt="misuse examples"></div>
+  <div class="card" style="margin-top:16px"><img src="logo/tovyo-logo-clearspace.svg" width="860" alt="clear space"></div>
+</div>
+</body>
+</html>

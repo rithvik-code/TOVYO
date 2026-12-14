@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 340" width="860" height="340" role="img" aria-labelledby="tvClearspaceTitle">
+  <title id="tvClearspaceTitle">TOVYO logo clear space and minimum size</title>
+  <rect width="860" height="340" fill="#FAF7F0"/>
+
+  <rect x="60" y="70" width="658" height="150" fill="none" stroke="#B24A28" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <text x="60" y="56" font-family="Inter, sans-serif" font-size="13" fill="#4A5652">x = cap height ÷ 4 = 25 units. Keep 1x of air on every side.</text>
+
+  <g transform="translate(85,95)">
+    <g transform="translate(-6.24,-6.00) scale(1.1200)" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 18 L50 44" stroke="#0B1F1C"/>
+      <path d="M80 18 L50 44" stroke="#0B1F1C"/>
+      <path d="M50 44 L50 56" stroke="#0B1F1C"/>
+      <circle cx="50" cy="74" r="9" fill="#B24A28"/>
+    </g>
+    <g transform="translate(144,0)" fill="none" stroke="#0B1F1C" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="translate(8,0)"><path d="M6.5 6.5 H63.5"/><path d="M35 6.5 V93.5"/></g>
+      <g transform="translate(94,0)"><circle cx="43.5" cy="50" r="43.5"/></g>
+      <g transform="translate(197,0)"><path d="M6.5 6.5 L35 93.5"/><path d="M63.5 6.5 L35 93.5"/></g>
+      <g transform="translate(283,0)"><path d="M6.5 6.5 L35 50"/><path d="M63.5 6.5 L35 50"/><path d="M35 50 V93.5"/></g>
+      <g transform="translate(369,0)"><circle cx="43.5" cy="50" r="43.5"/></g>
+    </g>
+  </g>
+
+  <text x="60" y="262" font-family="Inter, sans-serif" font-size="13" fill="#4A5652">Minimum sizes</text>
+
+  <g transform="translate(60,276) scale(0.28)">
+    <g transform="translate(-6.24,-6.00) scale(1.1200)" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 18 L50 44" stroke="#0B1F1C"/><path d="M80 18 L50 44" stroke="#0B1F1C"/><path d="M50 44 L50 56" stroke="#0B1F1C"/>
+      <circle cx="50" cy="74" r="9" fill="#B24A28"/>
+    </g>
+    <g transform="translate(144,0)" fill="none" stroke="#0B1F1C" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="translate(8,0)"><path d="M6.5 6.5 H63.5"/><path d="M35 6.5 V93.5"/></g>
+      <g transform="translate(94,0)"><circle cx="43.5" cy="50" r="43.5"/></g>
+      <g transform="translate(197,0)"><path d="M6.5 6.5 L35 93.5"/><path d="M63.5 6.5 L35 93.5"/></g>
+      <g transform="translate(283,0)"><path d="M6.5 6.5 L35 50"/><path d="M63.5 6.5 L35 50"/><path d="M35 50 V93.5"/></g>
+      <g transform="translate(369,0)"><circle cx="43.5" cy="50" r="43.5"/></g>
+    </g>
+  </g>
+  <text x="250" y="305" font-family="Inter, sans-serif" font-size="12" fill="#5F6B66">Lockup 120 px / 32 mm</text>
+
+  <g transform="translate(420,272) scale(0.40)" fill="none" stroke="#0B1F1C" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 18 L50 44"/><path d="M80 18 L50 44"/><path d="M50 44 L50 56"/>
+    <circle cx="50" cy="74" r="9" fill="#B24A28"/>
+  </g>
+  <text x="475" y="305" font-family="Inter, sans-serif" font-size="12" fill="#5F6B66">Symbol 24 px</text>
+
+  <g transform="translate(610,278) scale(0.86)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#0B1F1C" stroke-width="4.4">
+      <path d="M7.4 6.2 L15.4 13.4"/><path d="M24.6 6.2 L16.6 13.4"/><path d="M16 13.4 L16 17"/>
+    </g>
+    <circle cx="16" cy="22.8" r="3" fill="#B24A28"/>
+  </g>
+  <text x="660" y="305" font-family="Inter, sans-serif" font-size="12" fill="#5F6B66">Favicon 16 px</text>
+</svg>

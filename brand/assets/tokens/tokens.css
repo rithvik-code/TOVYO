@@ -1,0 +1,256 @@
+/* TOVYO design tokens — generated from tokens.json
+   Do not edit values by hand. Change tokens.json, then regenerate.
+   Semantic names only in product code. Never use a raw hex outside this file. */
+
+:root {
+  /* ---- brand ---- */
+  --tv-ink: #0B1F1C;
+  --tv-clay: #B24A28;
+  --tv-pine: #14453B;
+
+  /* ---- neutral surfaces ---- */
+  --tv-paper: #FAF7F0;
+  --tv-surface: #FFFFFF;
+  --tv-surface-sunken: #F2EEE3;
+  --tv-surface-wash: #FFFDF8;
+
+  /* ---- borders ---- */
+  --tv-border: #E3DCCB;
+  --tv-border-strong: #C9BFA9;
+  --tv-border-interactive: #8C8578; /* 3.42:1 on paper */
+
+  /* ---- text ---- */
+  --tv-text: #0B1F1C;              /* 16.00:1 on paper */
+  --tv-text-secondary: #4A5652;    /* 7.15:1 */
+  --tv-text-tertiary: #5F6B66;     /* 5.19:1 */
+  --tv-text-on-ink: #F4F1E8;
+  --tv-text-on-clay: #FFFFFF;      /* 5.38:1 */
+  --tv-text-link: #14453B;
+
+  /* ---- tints ---- */
+  --tv-clay-wash: #F7E7DE;
+  --tv-pine-wash: #E2EDE8;
+
+  /* ---- semantic ---- */
+  --tv-success: #1F6B4A;
+  --tv-warning: #8A5A00;
+  --tv-danger: #A3342B;
+  --tv-info: #2C5A6B;
+  --tv-success-wash: #E4EFE9;
+  --tv-warning-wash: #F6EEDC;
+  --tv-danger-wash: #F8E6E4;
+  --tv-info-wash: #E5EEF1;
+
+  /* ---- data viz ---- */
+  --tv-series-1: #C05B33;
+  --tv-series-2: #2E6F5C;
+  --tv-series-3: #46627F;
+  --tv-series-4: #A67C24;
+  --tv-series-5: #2E7F86;
+  --tv-series-6: #7A4A63;
+  --tv-series-7: #5F7A3A;
+  --tv-series-8: #4C5551;
+  --tv-grid: #E3DCCB;
+  --tv-axis: #8C8578;
+
+  /* ---- type ---- */
+  --tv-font-display: "Instrument Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --tv-font-ui: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --tv-font-reading: "Source Serif 4", Georgia, serif;
+  --tv-font-code: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --tv-font-math: "KaTeX_Main", "STIX Two Math", "Cambria Math", serif;
+
+  --tv-text-2xs: 0.6875rem;
+  --tv-text-xs: 0.75rem;
+  --tv-text-sm: 0.875rem;
+  --tv-text-base: 1rem;
+  --tv-text-md: 1.125rem;
+  --tv-text-lg: 1.25rem;
+  --tv-text-xl: 1.5rem;
+  --tv-text-2xl: 1.875rem;
+  --tv-text-3xl: 2.25rem;
+  --tv-text-4xl: 3rem;
+  --tv-text-5xl: 3.75rem;
+  --tv-text-6xl: 4.5rem;
+
+  --tv-leading-tight: 1.1;
+  --tv-leading-snug: 1.25;
+  --tv-leading-normal: 1.5;
+  --tv-leading-reading: 1.72;
+
+  --tv-tracking-display: -0.02em;
+  --tv-tracking-heading: -0.01em;
+  --tv-tracking-caps: 0.08em;
+
+  /* ---- space, radius, shadow ---- */
+  --tv-space-1: 0.25rem;
+  --tv-space-2: 0.5rem;
+  --tv-space-3: 0.75rem;
+  --tv-space-4: 1rem;
+  --tv-space-5: 1.25rem;
+  --tv-space-6: 1.5rem;
+  --tv-space-8: 2rem;
+  --tv-space-10: 2.5rem;
+  --tv-space-12: 3rem;
+  --tv-space-16: 4rem;
+  --tv-space-20: 5rem;
+  --tv-space-24: 6rem;
+
+  --tv-radius-xs: 4px;
+  --tv-radius-sm: 6px;
+  --tv-radius-md: 10px;
+  --tv-radius-lg: 14px;
+  --tv-radius-xl: 20px;
+  --tv-radius-pill: 999px;
+
+  --tv-shadow-xs: 0 1px 2px rgba(11, 31, 28, 0.06);
+  --tv-shadow-sm: 0 1px 3px rgba(11, 31, 28, 0.08), 0 1px 2px rgba(11, 31, 28, 0.04);
+  --tv-shadow-md: 0 4px 12px rgba(11, 31, 28, 0.08), 0 1px 3px rgba(11, 31, 28, 0.05);
+  --tv-shadow-lg: 0 12px 32px rgba(11, 31, 28, 0.10), 0 2px 6px rgba(11, 31, 28, 0.05);
+  --tv-shadow-focus: 0 0 0 3px rgba(178, 74, 40, 0.28);
+
+  /* ---- motion ---- */
+  --tv-dur-instant: 80ms;
+  --tv-dur-fast: 140ms;
+  --tv-dur-base: 200ms;
+  --tv-dur-slow: 320ms;
+  --tv-dur-deliberate: 480ms;
+  --tv-ease-standard: cubic-bezier(0.2, 0, 0.2, 1);
+  --tv-ease-enter: cubic-bezier(0.16, 1, 0.3, 1);
+  --tv-ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --tv-ease-spring: cubic-bezier(0.34, 1.3, 0.64, 1);
+
+  color-scheme: light;
+}
+
+/* Dark theme. Applied by .theme-dark on <html> or by system preference. */
+.theme-dark,
+html.dark {
+  color-scheme: dark;
+
+  --tv-paper: #071311;
+  --tv-surface: #0E1D19;
+  --tv-surface-sunken: #0B1714;
+  --tv-surface-wash: #152A24;
+
+  --tv-border: #24352E;
+  --tv-border-strong: #35473E;
+  --tv-border-interactive: #5E7068; /* 3.30:1 on surface */
+
+  --tv-text: #F4F1E8;              /* 16.75:1 on bg */
+  --tv-text-secondary: #B4BCB4;    /* 8.93:1 */
+  --tv-text-tertiary: #8E9A93;     /* 5.95:1 */
+  --tv-text-on-ink: #0B1F1C;
+  --tv-text-on-clay: #14211C;
+  --tv-text-link: #7FBFAA;
+
+  --tv-clay: #E08A63;              /* 6.61:1 on dark surface */
+  --tv-pine: #7FBFAA;
+  --tv-clay-wash: #2A1B14;
+  --tv-pine-wash: #11261F;
+
+  --tv-success: #7FBFAA;
+  --tv-warning: #E3B25C;
+  --tv-danger: #F09184;
+  --tv-info: #8FBECC;
+  --tv-success-wash: #11261F;
+  --tv-warning-wash: #2A2314;
+  --tv-danger-wash: #2C1917;
+  --tv-info-wash: #101F24;
+
+  --tv-series-1: #E08A63;
+  --tv-series-2: #7FBFAA;
+  --tv-series-3: #8DA9C4;
+  --tv-series-4: #D9B86A;
+  --tv-series-5: #86C2C7;
+  --tv-series-6: #C093AE;
+  --tv-series-7: #A3BF7E;
+  --tv-series-8: #A7B2AD;
+  --tv-grid: #24352E;
+  --tv-axis: #5E7068;
+
+  --tv-shadow-focus: 0 0 0 3px rgba(224, 138, 99, 0.35);
+}
+
+/* Respect the operating system preference when no explicit theme is set. */
+@media (prefers-color-scheme: dark) {
+  html:not(.theme-light) {
+    color-scheme: dark;
+    --tv-paper: #071311;
+    --tv-surface: #0E1D19;
+    --tv-surface-sunken: #0B1714;
+    --tv-surface-wash: #152A24;
+    --tv-border: #24352E;
+    --tv-border-strong: #35473E;
+    --tv-border-interactive: #5E7068;
+    --tv-text: #F4F1E8;
+    --tv-text-secondary: #B4BCB4;
+    --tv-text-tertiary: #8E9A93;
+    --tv-text-on-ink: #0B1F1C;
+    --tv-text-on-clay: #14211C;
+    --tv-text-link: #7FBFAA;
+    --tv-clay: #E08A63;
+    --tv-pine: #7FBFAA;
+    --tv-clay-wash: #2A1B14;
+    --tv-pine-wash: #11261F;
+    --tv-success: #7FBFAA;
+    --tv-warning: #E3B25C;
+    --tv-danger: #F09184;
+    --tv-info: #8FBECC;
+    --tv-series-1: #E08A63;
+    --tv-series-2: #7FBFAA;
+    --tv-series-3: #8DA9C4;
+    --tv-series-4: #D9B86A;
+    --tv-series-5: #86C2C7;
+    --tv-series-6: #C093AE;
+    --tv-series-7: #A3BF7E;
+    --tv-series-8: #A7B2AD;
+    --tv-grid: #24352E;
+    --tv-axis: #5E7068;
+  }
+}
+
+/* ---------------------------------------------------------------
+   Base semantic roles. Components use these, never the raw scale.
+   --------------------------------------------------------------- */
+:root {
+  --bg-canvas: var(--tv-paper);
+  --bg-surface: var(--tv-surface);
+  --bg-sunken: var(--tv-surface-sunken);
+  --bg-inverse: var(--tv-ink);
+
+  --fg-default: var(--tv-text);
+  --fg-muted: var(--tv-text-secondary);
+  --fg-subtle: var(--tv-text-tertiary);
+  --fg-inverse: var(--tv-text-on-ink);
+  --fg-accent: var(--tv-clay);
+
+  --border-default: var(--tv-border);
+  --border-control: var(--tv-border-interactive);
+  --border-accent: var(--tv-clay);
+
+  --action-primary-bg: var(--tv-ink);
+  --action-primary-fg: var(--tv-text-on-ink);
+  --action-primary-bg-hover: #16302A;
+  --action-accent-bg: var(--tv-clay);
+  --action-accent-fg: var(--tv-text-on-clay);
+}
+
+/* Reduced motion: no transforms, no smooth scrolling, instant state changes. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --tv-dur-instant: 1ms;
+    --tv-dur-fast: 1ms;
+    --tv-dur-base: 1ms;
+    --tv-dur-slow: 1ms;
+    --tv-dur-deliberate: 1ms;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+    scroll-behavior: auto !important;
+  }
+}

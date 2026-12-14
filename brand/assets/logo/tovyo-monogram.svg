@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="tvTitle">
+  <title id="tvTitle">TOVYO monogram</title>
+  <rect width="512" height="512" rx="115" fill="#B24A28"/>
+  <g transform="translate(86.00,86.00) scale(3.4000)" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 18 L50 44" stroke="#FAF7F0"/>
+    <path d="M80 18 L50 44" stroke="#FAF7F0"/>
+    <path d="M50 44 L50 56" stroke="#FAF7F0"/>
+    <circle cx="50" cy="74" r="9" fill="#0B1F1C" stroke="none"/>
+  </g>
+</svg>

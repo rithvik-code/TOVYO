@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 608 100" width="608" height="100" role="img" aria-labelledby="tvTitle">
+  <title id="tvTitle">TOVYO primary logo, light background</title>
+  <g transform="translate(-6.24,-6.00) scale(1.1200)" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 18 L50 44" stroke="#0B1F1C"/>
+    <path d="M80 18 L50 44" stroke="#0B1F1C"/>
+    <path d="M50 44 L50 56" stroke="#0B1F1C"/>
+    <circle cx="50" cy="74" r="9" fill="#B24A28" stroke="none"/>
+  </g>
+  <g transform="translate(144,0)" fill="none" stroke="#0B1F1C" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(8,0)">
+      <path d="M6.5 6.5 H63.5"/>
+      <path d="M35 6.5 V93.5"/>
+    </g>
+    <g transform="translate(94,0)"><circle cx="43.5" cy="50" r="43.5"/></g>
+    <g transform="translate(197,0)">
+      <path d="M6.5 6.5 L35 93.5"/>
+      <path d="M63.5 6.5 L35 93.5"/>
+    </g>
+    <g transform="translate(283,0)">
+      <path d="M6.5 6.5 L35 50"/>
+      <path d="M63.5 6.5 L35 50"/>
+      <path d="M35 50 V93.5"/>
+    </g>
+    <g transform="translate(369,0)"><circle cx="43.5" cy="50" r="43.5"/></g>
+  </g>
+</svg>

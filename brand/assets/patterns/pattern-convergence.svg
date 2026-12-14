@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="tvPatternTitle">
+  <title id="tvPatternTitle">TOVYO convergence pattern</title>
+  <!-- Seamless 120 x 120 tile. Nodes at the four corners and one at the centre;
+       the links run on the diagonals so the tile joins without a visible seam.
+       Use as a background texture at the strength shown here, never behind body
+       text. For dark surfaces swap ink for paper. -->
+  <defs>
+    <pattern id="tvConvergence" width="120" height="120" patternUnits="userSpaceOnUse">
+      <g stroke="#0B1F1C" stroke-width="1.2" fill="none" opacity="0.18">
+        <path d="M0 0 L60 60 M120 0 L60 60 M0 120 L60 60 M120 120 L60 60"/>
+        <path d="M0 0 H120 M0 120 H120 M0 0 V120 M120 0 V120"/>
+      </g>
+      <g fill="#0B1F1C" opacity="0.24">
+        <circle cx="0" cy="0" r="2.4"/><circle cx="120" cy="0" r="2.4"/>
+        <circle cx="0" cy="120" r="2.4"/><circle cx="120" cy="120" r="2.4"/>
+      </g>
+      <circle cx="60" cy="60" r="5" fill="none" stroke="#B24A28" stroke-width="2" opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="240" height="240" fill="url(#tvConvergence)"/>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="tvSlideTitle">
+  <title id="tvSlideTitle">TOVYO presentation cover</title>
+  <!-- Deck grid: 96 px margins, 12 columns, 24 px gutters. Type: 76 / 40 / 26. -->
+  <rect width="1920" height="1080" fill="#FAF7F0"/>
+
+  <defs>
+    <pattern id="slideNodes" width="160" height="160" patternUnits="userSpaceOnUse">
+      <g stroke="#0B1F1C" stroke-width="1.2" fill="none" opacity="0.14">
+        <path d="M80 80 L160 0 M80 80 L160 160 M80 80 L0 0 M80 80 L0 160"/>
+      </g>
+      <circle cx="80" cy="80" r="6" fill="none" stroke="#B24A28" stroke-width="2" opacity="0.4"/>
+    </pattern>
+  </defs>
+  <rect x="1120" y="0" width="800" height="1080" fill="url(#slideNodes)"/>
+
+  <g transform="translate(96,88) scale(0.62)">
+    <g transform="translate(-6.24,-6.00) scale(1.1200)" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 18 L50 44" stroke="#0B1F1C"/>
+      <path d="M80 18 L50 44" stroke="#0B1F1C"/>
+      <path d="M50 44 L50 56" stroke="#0B1F1C"/>
+      <circle cx="50" cy="74" r="9" fill="#B24A28"/>
+    </g>
+    <g transform="translate(144,0)" fill="none" stroke="#0B1F1C" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="translate(8,0)"><path d="M6.5 6.5 H63.5"/><path d="M35 6.5 V93.5"/></g>
+      <g transform="translate(94,0)"><circle cx="43.5" cy="50" r="43.5"/></g>
+      <g transform="translate(197,0)"><path d="M6.5 6.5 L35 93.5"/><path d="M63.5 6.5 L35 93.5"/></g>
+      <g transform="translate(283,0)"><path d="M6.5 6.5 L35 50"/><path d="M63.5 6.5 L35 50"/><path d="M35 50 V93.5"/></g>
+      <g transform="translate(369,0)"><circle cx="43.5" cy="50" r="43.5"/></g>
+    </g>
+  </g>
+
+  <text x="96" y="520" font-family="Instrument Sans, Inter, sans-serif" font-size="76" font-weight="600" letter-spacing="-1.6" fill="#0B1F1C">Your material.</text>
+  <text x="96" y="612" font-family="Instrument Sans, Inter, sans-serif" font-size="76" font-weight="600" letter-spacing="-1.6" fill="#0B1F1C">Your deadline.</text>
+  <text x="96" y="704" font-family="Instrument Sans, Inter, sans-serif" font-size="76" font-weight="600" letter-spacing="-1.6" fill="#B24A28">A course built around</text>
+  <text x="96" y="796" font-family="Instrument Sans, Inter, sans-serif" font-size="76" font-weight="600" letter-spacing="-1.6" fill="#B24A28">what you actually know.</text>
+
+  <text x="96" y="912" font-family="Inter, sans-serif" font-size="26" fill="#4A5652">Phase 03 · Brand presentation · December 2026</text>
+
+  <!-- Oversized mark as a quiet watermark on the right third. -->
+  <g transform="translate(1250,250) scale(4.2)" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" opacity="0.16">
+    <path d="M20 18 L50 44" stroke="#0B1F1C"/>
+    <path d="M80 18 L50 44" stroke="#0B1F1C"/>
+    <path d="M50 44 L50 56" stroke="#0B1F1C"/>
+    <circle cx="50" cy="74" r="9" fill="#B24A28" stroke="none"/>
+  </g>
+  <text x="1250" y="820" font-family="Inter, sans-serif" font-size="26" fill="#5F6B66">One intelligence.</text>
+  <text x="1250" y="856" font-family="Inter, sans-serif" font-size="26" fill="#5F6B66">Every subject. Every learner.</text>
+</svg>
