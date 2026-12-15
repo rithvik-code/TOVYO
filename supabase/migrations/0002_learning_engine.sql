@@ -748,6 +748,37 @@ $$;
 revoke all on function public.accept_course_invitation(uuid) from public;
 grant execute on function public.accept_course_invitation(uuid) to authenticated;
 
+-- Only staff may publish a course or claim the TOVYO owner kind. An author can
+-- submit for review; publishing is a review decision. This closes a gap that a
+-- plain owner policy would leave open.
+create or replace function public.guard_course_publish()
+returns trigger
+language plpgsql
+security definer
+set search_path = public
+as $$
+begin
+  if public.is_staff() then
+    return new;
+  end if;
+
+  if new.visibility = 'published' and (old.visibility is distinct from 'published') then
+    raise exception 'Only staff can publish a course.' using errcode = '42501';
+  end if;
+
+  if new.owner_kind = 'tovyo' and old.owner_kind is distinct from 'tovyo' then
+    raise exception 'Only staff can mark a course as TOVYO-owned.' using errcode = '42501';
+  end if;
+
+  return new;
+end;
+$$;
+
+drop trigger if exists courses_guard_publish on public.courses;
+create trigger courses_guard_publish
+  before update on public.courses
+  for each row execute function public.guard_course_publish();
+
 -- Keep updated_at honest on the new tables.
 do $$
 declare
