@@ -1,9 +1,27 @@
 # TOVYO
 
-TOVYO is a learning platform built in phases. The current build is Phase 09 —
-the Interactive Learning Experience Engine, on top of Phases 05–08.
+From what you know to what you must prove.
 
-* App and setup: `app/README.md`
-* Phase 09 design: `architecture/09-experience.md`
-* Phase 09 tool evaluation: `architecture/09-experience-technology-evaluation.md`
-* Change history: `app/CHANGELOG.md`
+## Quick start
+
+```bash
+cd app
+npm install
+cp .env.example .env.local
+# Fill in .env.local
+npm run dev
+```
+
+## Checks
+
+```bash
+npm run db:verify
+npx tsc --noEmit
+npm run lint
+npm run build
+npx vitest run
+```
+
+## Documentation
+
+See `architecture/` and `docs/`.
